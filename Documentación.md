@@ -9,7 +9,7 @@
 * Creación de palabras horizontal y verticalmente
 * Actualización del juego con nueva información de otros jugadores
 * Finalización del juego
-###Historias de usuario
+### Historias de usuario
 1. Como jugador quiero que haya un menú sencillo, para así poder controlar bien el juego y que no haya ambigüedades.
 2. Como jugador, quiero poder crear una partida, para poder definir un número de jugadores.
 3. Como jugador espero que el sistema me brinde una manera sencilla de poder invitar a mis amigos a jugar, para poder jugar sin problemas.
