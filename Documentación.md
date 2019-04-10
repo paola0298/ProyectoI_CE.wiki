@@ -22,6 +22,7 @@
 10. Como jugador quiero que no se salten turnos, para que sea un juego justo.
 11. Como jugador espero que cuando algún jugador realiza su turno, los demás puedan ver que movimientos hizo, para poder estar actualizado en todo momento.
 12. Como jugador espero que hayan varias formas de ganar el juego, para que sea un juego más entretenido.
+#### Prueba
 
 
 
