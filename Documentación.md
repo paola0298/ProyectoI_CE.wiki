@@ -22,7 +22,10 @@
 10. Como jugador quiero que no se salten turnos, para que sea un juego justo.
 11. Como jugador espero que cuando algún jugador realiza su turno, los demás puedan ver que movimientos hizo, para poder estar actualizado en todo momento.
 12. Como jugador espero que hayan varias formas de ganar el juego, para que sea un juego más entretenido.
-#### Prueba
+### Descomposición de user story en tareas 
+1. Como jugador quiero que haya un menú sencillo, para así poder controlar bien el juego y que no haya ambigüedades.
+1.1 Creación de la pantalla de inicio.
+
 
 
 
