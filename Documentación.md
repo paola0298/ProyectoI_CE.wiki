@@ -1,4 +1,7 @@
 ## Descripción del problema
+Se debe desarrollar el juego Scrabble utilizando el lenguaje de programación Java, utilizando una lógica Servidor-Cliente. De 2 a 4 jugadores pueden participar en una misma partida con el objetivo de competir entre ellos. El jugador tiene dos opciones para jugar, puede elegir si crea una nueva partida o si se une a una ya existente, esto último lo puede lograr compartiendo un código que se le pedirá a los usuarios que quieran unirse a la partida.
+
+
 
 ## Planificación y administración del proyecto
 ### Lista de Features:
@@ -23,15 +26,37 @@
 11. Como jugador espero que cuando algún jugador realiza su turno, los demás puedan ver que movimientos hizo, para poder estar actualizado en todo momento.
 12. Como jugador espero que hayan varias formas de ganar el juego, para que sea un juego más entretenido.
 ### Descomposición de user story en tareas 
-1. Como jugador quiero que haya un menú sencillo, para así poder controlar bien el juego y que no haya ambigüedades.
-1.1 Creación de la pantalla de inicio.
-
-
-
-
-
-
-
+1. Creación de la pantalla de inicio.
+2. * Creación de la pantalla para crear una nueva partida.
+   * Conexión con el servidor.
+   * (Servidor) Manejar conexiones con los jugadores.
+   * (Servidor) Verificar que tipo de acción se desea realizar.
+   * (Servidor) Creación de lista de partidas.
+   * (Servidor) Creación de lista de jugadores con sus IDs.
+   * Envío de información al servidor.
+   * Generación de ID único para cada jugador.
+   * Creación de una nueva partida.
+   * Recepción de información del servidor.
+   * Unión de jugador a nueva partida.
+3. Generación de ID único para cada partida.
+4. * Creación de pantalla para unión a partida existente.
+   * Unión de jugador a partida existente por medio del ID de la partida.
+   * Actualización del juego para los demás jugadores.
+5. * Generación aleatoria de piezas para cada jugador.
+   * Escoger aleatoriamente a un jugador para iniciar la partida.
+   * Creación de la pantalla de juego. 
+   * Creación de cuadrícula de juego o actualización de cuadrícula.
+   * Carga de diccionario.
+6. * Drag and drop de letras para formar las palabras.
+   * Obtención de la palabra creada por el jugador en la cuadrícula.
+7. Envío de la palabra creada al servidor para validarla.
+8. Dar 2 oportunidades al jugador del turno actual para formar un palabra, caso contrario dar la oportunidad de consultar al experto en palabras. 
+9. * Manejo de SMS para el experto en palabras.
+   * Recepción de respuesta del experto.
+   * Agregación de palabra nueva al diccionario de palabras.
+10. Validación del turno actual por medio del ID único de cada jugador.
+11. Actualización del juego cada vez que un jugador realiza un movimiento o completa su turno.
+12. Validar que el jugador con el puntaje más alto o el que acabe con todas sus fichas primero gane.
 ## Diagrama de clases 
 
 ## Descripción de las estructuras de datos desarrolladas
