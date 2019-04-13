@@ -57,7 +57,9 @@ Se debe desarrollar el juego Scrabble utilizando el lenguaje de programación Ja
 10. Validación del turno actual por medio del ID único de cada jugador.
 11. Actualización del juego cada vez que un jugador realiza un movimiento o completa su turno.
 12. Validar que el jugador con el puntaje más alto o el que acabe con todas sus fichas primero gane.
+
 ## Diagrama de clases 
+![](https://github.com/paola0298/ProyectoI_CE/blob/master/res/images/Captura%20de%20pantalla%20de%202019-04-12%2022-37-03.png)
 
 ## Descripción de las estructuras de datos desarrolladas
 Se utilizo como estructura de datos listas enlazadas simple y circular, las cuales consiste en el almacenamiento de nodos. Para la solución del proyecto se utilizo de una lista enlazada simple la cual tiene solo una dirección. Además para el tablero se utiliza una matriz. La cual esta conformada de listas enlazadas. 
