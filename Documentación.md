@@ -60,8 +60,14 @@ Se debe desarrollar el juego Scrabble utilizando el lenguaje de programación Ja
 ## Diagrama de clases 
 
 ## Descripción de las estructuras de datos desarrolladas
-Se utilizo como estructura de datos listas enlazadas simple y circular, las cuales consiste en el almacenamiento de nodos. Para la solución del proyecto se utilizo de una lista enlazada simple la cual tiene solo una dirección. Además se utilizó una lista enlazada circular la cual tiene el ultimo enlace apunta al primero.
+Se utilizo como estructura de datos listas enlazadas simple y circular, las cuales consiste en el almacenamiento de nodos. Para la solución del proyecto se utilizo de una lista enlazada simple la cual tiene solo una dirección. Además para el tablero se utiliza una matriz. La cual esta conformada de listas enlazadas. 
 
 ## Descripción de algoritmos desarrollados
+Se utiliza una listas enlazadas para guardar:
+-Partidas existentes
+-Jugadores
+-Fichas
+-Palabras Actuales
+ 
 
 ## Problemas encontrados
