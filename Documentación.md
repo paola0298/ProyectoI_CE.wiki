@@ -59,7 +59,6 @@ Se debe desarrollar el juego Scrabble utilizando el lenguaje de programación Ja
 12. Validar que el jugador con el puntaje más alto o el que acabe con todas sus fichas primero gane.
 
 ## Diagrama de clases 
-![](https://github.com/paola0298/ProyectoI_CE/blob/master/res/images/Captura%20de%20pantalla%20de%202019-04-12%2022-37-03.png)
 
 ![](https://github.com/paola0298/ProyectoI_CE/blob/master/res/images/Diagramadeclases.png)
 
