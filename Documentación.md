@@ -62,7 +62,7 @@ Se debe desarrollar el juego Scrabble utilizando el lenguaje de programación Ja
 ![](https://github.com/paola0298/ProyectoI_CE/blob/master/res/images/Captura%20de%20pantalla%20de%202019-04-12%2022-37-03.png)
 
 ## Descripción de las estructuras de datos desarrolladas
-Se utilizo como estructura de datos listas enlazadas simple y circular, las cuales consiste en el almacenamiento de nodos. Para la solución del proyecto se utilizo de una lista enlazada simple la cual tiene solo una dirección. Además para el tablero se utiliza una matriz. La cual esta conformada de listas enlazadas. 
+Se utilizo como estructura de datos listas enlazadas simple y circular, las cuales consisten en el almacenamiento de nodos. Para la solución del proyecto se utilizó una lista enlazada simple la cual tiene sólo una dirección. Además, para el tablero se utiliza una matriz, la cual es una matriz bidimensional que tiene objetos de tipo Token. 
 
 ## Descripción de algoritmos desarrollados
 Se utiliza una listas enlazadas para guardar:
@@ -70,14 +70,14 @@ Se utiliza una listas enlazadas para guardar:
 -Jugadores
 -Fichas
 -Palabras Actuales
-Para validar el que el jugador entre a una partida existente se utilizara un ID de partida. La lista se recorre hasta encontrar el ID de la partida de no encontrarse se le informa al jugador. 
-Para colocar las palabras se presiona la letra y luego se presiona donde quiere que se coloque. El usuario puede preguntar por medio de un mensaje a un experto si la palabra creada es valida.
-Al usuario colocar una palabra en la matriz, se actualiza la matriz internamente con controler y al presionar el botón se envía al servidor, donde se actualiza el juego para los demás jugadores.
+Para validar el que el jugador entre a una partida existente se utilizará un ID de partida. La lista se recorre hasta encontrar el ID de la partida, de no encontrarse se le informa al jugador. 
+Para colocar las palabras se presiona la letra y luego se presiona donde quiere que se coloque. El usuario puede preguntar por medio de un mensaje a un experto si la palabra creada es valida, si quiere intentar otra vez o pasar el turno.
+Al usuario colocar una palabra en la matriz, se actualiza la matriz internamente y al presionar el botón se envía al servidor, donde se actualiza el juego para los demás jugadores.
 
 
 ## Problemas encontrados
 
-Durante el diseño del proyecto se encontraron problemas en la definición de las tareas, debido a la dependencia de algunas tareas sobre otras, en el momento del desarrollo se dieron complicaciones para probar los algoritmos porque para probar el algoritmo para la obtención de la palabra creada por el jugador en la cuadricula se necesitaba el algoritmo crear la palabra y este no estaba completado aún. Por fortuna esto no impidió que las partes esenciales del proyecto se pudieran desarrollar sin problemas mayores.
+Durante el diseño del proyecto se encontraron problemas en la definición de las tareas, debido a la dependencia de algunas tareas sobre otras. En el momento del desarrollo se dieron complicaciones para probar los algoritmos porque para probar el algoritmo para la obtención de la palabra creada por el jugador en la cuadricula se necesitaba el algoritmo crear la palabra y este no estaba completado aún. Por fortuna esto no impidió que las partes esenciales del proyecto se pudieran desarrollar sin problemas mayores.
 
 En la utilización de la librería gráfica JavaFX se encontraron problemas para adaptar la librearía mencionada a la solución por lo que se requirió modificar en parte del diseño para compatibilizar la solución a las herramientas disponibles. También se tuvieron problemas para hacer que el cliente supiera cuando ya era su turno, y se resolvió utilizando hilos, esto para consultárselo al servidor cada cierto intervalo de tiempo.
 
