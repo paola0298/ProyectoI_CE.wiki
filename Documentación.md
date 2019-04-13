@@ -68,6 +68,7 @@ Se utiliza una listas enlazadas para guardar:
 -Jugadores
 -Fichas
 -Palabras Actuales
- 
+Para validar el que el jugador entre a una partida existente se utilizara un ID de partida. La lista se recorre hasta encontrar el ID de la partida de no encontrarse se le informa al jugador. 
+
 
 ## Problemas encontrados
