@@ -69,6 +69,12 @@ Se utiliza una listas enlazadas para guardar:
 -Fichas
 -Palabras Actuales
 Para validar el que el jugador entre a una partida existente se utilizara un ID de partida. La lista se recorre hasta encontrar el ID de la partida de no encontrarse se le informa al jugador. 
+Para colocar las palabras se presiona la letra y luego se presiona donde quiere que se coloque. El usuario puede preguntar por medio de un mensaje a un experto si la palabra creada es valida.
+Al usuario colocar una palabra en la matriz, se actualiza la matriz internamente con controler y al presionar el botón se envía al servidor, donde se actualiza el juego para los demás jugadores.
 
 
 ## Problemas encontrados
+
+Durante el diseño del proyecto se encontraron problemas en la definición de las tareas, debido a la dependencia de algunas tareas sobre otras, en el momento del desarrollo se dieron complicaciones para probar los algoritmos porque para probar el algoritmo para la obtención de la palabra creada por el jugador en la cuadricula se necesitaba el algoritmo crear la palabra y este no estaba completado aún. Por fortuna esto no impidió que las partes esenciales del proyecto se pudieran desarrollar sin problemas mayores.
+
+En la utilización de la librería gráfica JavaFX se encontraron problemas para adaptar la librearía mencionada a la solución por lo que se requirió modificar en parte del diseño para compatibilizar la solución a las herramientas disponibles.
